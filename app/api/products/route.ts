@@ -12,6 +12,7 @@ export async function POST(request: Request) {
   const product = await prisma.product.create({
     data: {
       name: body.name,
+      author: body.author,
       price: body.price,
     },
   });
